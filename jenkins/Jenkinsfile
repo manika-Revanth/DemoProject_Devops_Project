@@ -168,7 +168,7 @@ pipeline {
 
                 echo "========== Services =========="
 
-                kubectl get svc
+                kubectl get svc -n demo
 
                 echo "========== Images =========="
 
